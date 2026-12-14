@@ -1,0 +1,6 @@
+print('ingresa el primer numero')
+n1 = input()
+print('ingresa el segundo numero')
+n2 = input()
+resultado = int(n1) + int(n2)   
+print(f'EL resultado es: , {resultado}!')
